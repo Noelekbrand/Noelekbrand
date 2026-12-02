@@ -21,4 +21,4 @@ Mechatronics engineer in Gothenburg. I take ideas from simulation to working har
 
 ### Contact
 
-[Portfolio](https://noelekbrand.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/noel-ekbrand-6000582b3) · [CV](https://noelekbrand.github.io/portfolio/CV_Noel_Ekbrand_2026.pdf)
+[Portfolio](https://noelekbrand.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/noel-ekbrand) · [CV](https://noelekbrand.github.io/portfolio/CV_Noel_Ekbrand_2026.pdf)
